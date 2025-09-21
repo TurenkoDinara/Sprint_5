@@ -3,7 +3,7 @@ from locators import Locators
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
-class Test_Constructor_Crossing:
+class TestConstructorCrossing:
     def test_buns_cross(self, driver):
         driver.find_element(*Locators.SAUCES_SPAN).click()
         WebDriverWait(driver, 10).until(EC.visibility_of_element_located(Locators.SAUCES_SPAN))
